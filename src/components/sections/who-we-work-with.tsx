@@ -2,6 +2,7 @@
 
 import { Lightbulb, Target, Maximize } from "lucide-react";
 import { Reveal, RevealStagger } from "@/components/shared/reveal";
+import { ApplyButton } from "@/components/shared/apply-modal";
 
 const criteria = [
   {
@@ -68,12 +69,7 @@ export function WhoWeWorkWithSection() {
 
         <Reveal delay={0.4}>
           <div className="mt-16 flex flex-col items-center gap-3">
-            <a
-              href="#apply"
-              className="inline-flex h-12 items-center rounded-full bg-ink-950 px-8 text-sm font-semibold uppercase tracking-[0.04em] text-ink-0 transition-transform duration-200 hover:scale-[1.02] active:scale-[0.98]"
-            >
-              Apply Now
-            </a>
+            <ApplyButton variant="dark">Apply Now</ApplyButton>
             <p className="text-sm text-ink-500">
               If you&rsquo;re building a serious AI venture, StarBeta provides
               the architecture and platform to take it to market.

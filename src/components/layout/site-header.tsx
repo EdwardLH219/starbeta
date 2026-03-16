@@ -4,6 +4,7 @@ import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { Menu, X } from "lucide-react";
 import Link from "next/link";
+import { ApplyButton } from "@/components/shared/apply-modal";
 
 const navLinks = [
   { label: "About", href: "#why" },
@@ -60,12 +61,7 @@ export function SiteHeader() {
                 {link.label}
               </a>
             ))}
-            <a
-              href="#apply"
-              className="inline-flex h-10 items-center rounded-full bg-ink-950 px-5 text-sm font-semibold text-ink-0 transition-transform duration-200 hover:scale-[1.02] active:scale-[0.98]"
-            >
-              Apply to StarBeta
-            </a>
+            <ApplyButton variant="ghost" />
           </nav>
 
           {/* Mobile hamburger */}
@@ -119,16 +115,15 @@ export function SiteHeader() {
                   {link.label}
                 </motion.a>
               ))}
-              <motion.a
-                href="#apply"
-                onClick={() => setMobileOpen(false)}
+              <motion.div
                 initial={{ opacity: 0, y: 10 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ delay: 0.3, duration: 0.4 }}
-                className="mt-4 inline-flex h-12 items-center rounded-full bg-ink-950 px-8 text-base font-semibold text-ink-0"
+                className="mt-4"
+                onClick={() => setMobileOpen(false)}
               >
-                Apply to StarBeta
-              </motion.a>
+                <ApplyButton variant="dark" />
+              </motion.div>
             </nav>
           </motion.div>
         )}

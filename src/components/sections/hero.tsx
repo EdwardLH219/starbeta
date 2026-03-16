@@ -2,6 +2,7 @@
 
 import { motion } from "framer-motion";
 import { ArrowDown } from "lucide-react";
+import { ApplyButton } from "@/components/shared/apply-modal";
 
 export function HeroSection() {
   return (
@@ -51,12 +52,7 @@ export function HeroSection() {
           transition={{ duration: 0.6, delay: 0.9, ease: [0.16, 1, 0.3, 1] }}
           className="mt-10 flex flex-col items-center gap-4 sm:flex-row sm:justify-center"
         >
-          <a
-            href="#apply"
-            className="inline-flex h-12 items-center rounded-full bg-ink-950 px-8 text-sm font-semibold uppercase tracking-[0.04em] text-ink-0 transition-transform duration-200 hover:scale-[1.02] active:scale-[0.98]"
-          >
-            Apply to StarBeta
-          </a>
+          <ApplyButton variant="dark" />
           <a
             href="#why"
             className="inline-flex h-12 items-center gap-2 rounded-full border-[1.5px] border-ink-300 px-8 text-sm font-semibold text-ink-950 transition-all duration-200 hover:border-ink-950 hover:scale-[1.02] active:scale-[0.98]"

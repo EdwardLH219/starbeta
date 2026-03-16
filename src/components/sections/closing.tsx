@@ -1,6 +1,7 @@
 "use client";
 
 import { Reveal } from "@/components/shared/reveal";
+import { ApplyButton } from "@/components/shared/apply-modal";
 
 export function ClosingSection() {
   return (
@@ -22,12 +23,7 @@ export function ClosingSection() {
         </Reveal>
 
         <Reveal delay={0.3}>
-          <a
-            href="#apply"
-            className="mt-12 inline-flex h-14 items-center rounded-full bg-ink-0 px-10 text-sm font-semibold uppercase tracking-[0.04em] text-ink-950 transition-all duration-200 hover:bg-ink-100 hover:scale-[1.02] active:scale-[0.98]"
-          >
-            Apply to StarBeta
-          </a>
+          <ApplyButton variant="light" className="mt-12" />
         </Reveal>
 
         <Reveal delay={0.45}>
